@@ -8,5 +8,5 @@ return [
     'subject_not_found'              => 'Subject not found.',
     'unable_to_restore_this_model'   => 'Unable to restore this model',
     'model_successfully_restored'    => 'Model successfully restored',
-    'error_restoring_model'          => 'Erro ao restaurar modelo',
+    'error_restoring_model'          => 'Error restoring model',
 ];

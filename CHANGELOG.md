@@ -6,6 +6,8 @@ This branch (`1.x`) tracks the Filament v3 compatibility line.
 
 ## [Unreleased]
 
+## [2.1.3] - 2026-12-13
+
 ### Fixed
 - Missing `Log name` filter label in the Spanish (`es`), Persian (`fa`) and Brazilian Portuguese (`pt_BR`) translations, which fell back to English
 - Typos in the German (`de`), Dutch (`nl`), Brazilian Portuguese (`pt_BR`) and Portuguese (`pt_PT`) translations

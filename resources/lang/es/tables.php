@@ -34,5 +34,8 @@ return [
         'event' => [
             'label' => 'Evento',
         ],
+        'log_name' => [
+            'label' => 'Nombre del registro',
+        ],
     ],
 ];

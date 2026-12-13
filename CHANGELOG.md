@@ -6,6 +6,14 @@ This branch (`1.x`) tracks the Filament v3 compatibility line.
 
 ## [Unreleased]
 
+## [2.1.2] - 2026-12-13
+
+### Added
+- Bengali (`bn`) translation (#144, thanks @rabbybubun)
+
+### Fixed
+- `error_restoring_model` in the English locale was in Portuguese
+
 ## [2.1.1] - 2026-11-24
 
 ### Security

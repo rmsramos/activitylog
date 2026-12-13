@@ -22,7 +22,7 @@ return [
             'label' => 'Propriedades',
         ],
         'created_at' => [
-            'label' => 'Criando em',
+            'label' => 'Criado em',
         ],
         'old' => [
             'label' => 'Antigo',

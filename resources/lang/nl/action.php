@@ -2,9 +2,9 @@
 
 return [
     'modal' => [
-        'heading'     => 'Gebruikersctiviteiten Log',
+        'heading'     => 'Gebruikersactiviteiten Log',
         'description' => 'Volg alle gebruikersactiviteiten',
-        'tooltip'     => 'Gebruikersctiviteiten',
+        'tooltip'     => 'Gebruikersactiviteiten',
     ],
     'event' => [
         'created'  => 'aangemaakt',

@@ -7,7 +7,7 @@ return [
             'label' => 'Typ',
         ],
         'event' => [
-            'label' => 'Ereigniss',
+            'label' => 'Ereignis',
         ],
         'subject_type' => [
             'label' => 'Betreff',

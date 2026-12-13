@@ -44,6 +44,11 @@ ActivityLog Plugin is translated for :
 -   🇮🇱 Hebrew
 -   🇳🇱 Dutch
 -   🇱🇻 Latvian
+-   🇮🇩 Indonesian
+-   🇮🇹 Italian
+-   🇵🇱 Polish
+-   🇹🇷 Turkish
+-   🇧🇩 Bengali
 
 ## Installation
 
